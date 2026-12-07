@@ -1,11 +1,11 @@
-package nl.devtribe.in;
+package nl.devtribe.quarkus.testing.in;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.ws.rs.POST;
 import jakarta.ws.rs.Path;
-import nl.devtribe.out.CreateStapleOutCommand;
-import nl.devtribe.out.CreateStapleOutResponse;
-import nl.devtribe.out.StapleProducer;
+import nl.devtribe.quarkus.testing.out.CreateStapleOutCommand;
+import nl.devtribe.quarkus.testing.out.CreateStapleOutResponse;
+import nl.devtribe.quarkus.testing.out.StapleProducer;
 
 @ApplicationScoped
 @Path("/create")

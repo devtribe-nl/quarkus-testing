@@ -1,2 +1,2 @@
-# quarkus-rabbitmq-aot-jvm-demo
-Demo project to simply testing native quarkus applications.
+# Quarkus native testing
+Demo project to explain test strategies for Quarkus in native and JVM mode.
